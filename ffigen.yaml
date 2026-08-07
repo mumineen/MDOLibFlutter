@@ -1,0 +1,19 @@
+output: 'lib/src/bindings.dart'
+name: 'MdoLibFFIBindings'
+description: 'Auto-generated FFI bindings for MDOLib. Run: dart run ffigen'
+
+headers:
+  entry-points:
+    - 'ios/MDOLibFFI.xcframework/ios-arm64/MDOLibFFI.framework/Headers/ffi_export.h'
+
+functions:
+  include:
+    - 'mdo_ffi_.*'
+
+structs:
+  include:
+    - 'mdo_ffi_salaat_times_t'
+
+preamble: |
+  // AUTO GENERATED FILE, DO NOT EDIT.
+  // ignore_for_file: camel_case_types, non_constant_identifier_names, unnecessary_cast

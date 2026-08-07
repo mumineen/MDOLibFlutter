@@ -1,0 +1,5 @@
+framework module MDOLibFFI {
+    umbrella header "ffi_export.h"
+    export *
+    module * { export * }
+}

@@ -1,0 +1,15 @@
+name: mdolib_flutter_example
+description: Demonstrates mdolib_flutter salaat time calculations.
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  mdolib_flutter:
+    path: ../
+  timezone: ^0.10.0

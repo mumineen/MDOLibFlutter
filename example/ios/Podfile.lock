@@ -1,0 +1,21 @@
+PODS:
+  - Flutter (1.0.0)
+  - mdolib_flutter (1.0.0)
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - mdolib_flutter (from `.symlinks/plugins/mdolib_flutter/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  mdolib_flutter:
+    :path: ".symlinks/plugins/mdolib_flutter/ios"
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  mdolib_flutter: 97ccd72f333d1d48ab743a96c54f1ee98340e586
+
+PODFILE CHECKSUM: 3c63482e143d1b91d2d2560aee9fb04ecc74ac7e
+
+COCOAPODS: 1.15.2
