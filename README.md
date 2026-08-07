@@ -8,7 +8,7 @@ Flutter FFI wrapper for MDOLib — Islamic salaat time calculations for iOS, mac
 dependencies:
   mdolib_flutter:
     git:
-      url: https://github.com/your-org/mdolib_flutter.git
+      url: https://github.com/mumineen/MDOLibFlutter.git
 ```
 
 ## Usage
